@@ -1,6 +1,8 @@
-# Unity C# 게임 클라이언트 프로그래머
+# 게임 콘텐츠 프로그래머
 
-어떤 재미를 줄지 먼저 정하고, 그 재미가 나오도록 코드를 나눕니다. 아래 두 게임은 **기획 지도**에서 시작해 플레이 단계마다 무엇을 노렸고 어떤 코드로 만들었는지 따라가며 볼 수 있습니다.
+**Unity C# · TypeScript**
+
+어떤 경험을 줄지 직접 기획하고, 만들면서 다듬습니다. Unity로 만든 팀 게임 두 편과, AI 캐릭터 채팅을 미연시로 바꾼 크롬 익스텐션이 있습니다. 세 작품 모두 **기획 지도**에서 무엇을 노렸고 어떤 코드로 만들었는지 볼 수 있습니다.
 
 ## Shield & Shot
 
@@ -23,3 +25,14 @@
 - **기술:** Unity 6, C#, SQLite, ScriptableObject, Unity Input System
 
 **[기획 지도와 코드](https://sj97p.github.io/EscapeFromEternalReturn-CodeMap/)** · [게임 소개](https://github.com/SJ97p/EscapeFromEternalReturn-CodeMap)
+
+## 제타 미연시 모드
+
+<a href="https://github.com/SJ97p/zeta-visual-novel-mode"><img src="https://raw.githubusercontent.com/SJ97p/zeta-visual-novel-mode/HEAD/Docs/images/dialogue.jpg" width="480" alt="노을 지는 교실에 두 인물이 마주 서 있고 아래 대사창에 대사가 나오는 미연시 화면"></a>
+
+AI 캐릭터와 나누는 채팅을 화면 전체를 쓰는 미연시로 바꿔 주는 크롬 익스텐션입니다. 대화 기록을 읽는 것이 아니라 장면 안에 있다고 느끼도록, 대사에 맞춰 인물과 배경, 움직임을 연출합니다.
+
+- **맡은 일:** 개인 프로젝트. 기획, 연출 규칙, 구조 설계와 화면 판단 (코드 작성에는 AI 코딩 도구 사용)
+- **기술:** TypeScript, Chrome Extension, ONNX Runtime Web
+
+**[기획 지도와 구조](https://github.com/SJ97p/zeta-visual-novel-mode#구조)** · [작품 소개](https://github.com/SJ97p/zeta-visual-novel-mode) · [설치 파일](https://github.com/SJ97p/zeta-visual-novel-mode/releases/latest)
